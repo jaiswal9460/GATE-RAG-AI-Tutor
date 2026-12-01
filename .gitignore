@@ -1,0 +1,10 @@
+.DS_Store
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+
+/data/
+/answer_format_inspection.txt
+/chapter_report.txt
+/missing_questions_report.txt
