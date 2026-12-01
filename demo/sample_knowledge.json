@@ -1,0 +1,32 @@
+[
+  {
+    "id": "sample-process",
+    "topic": "Process basics",
+    "source": "Synthetic demo note",
+    "text": "A process is an executing instance of a program. The operating system tracks its current state and the resources assigned to it, such as processor time, memory, and open files."
+  },
+  {
+    "id": "sample-scheduling",
+    "topic": "CPU scheduling",
+    "source": "Synthetic demo note",
+    "text": "A CPU scheduler chooses a runnable task to execute. A time-sharing system can give each runnable task a short turn so that several tasks make progress."
+  },
+  {
+    "id": "sample-virtual-memory",
+    "topic": "Virtual memory",
+    "source": "Synthetic demo note",
+    "text": "Virtual memory gives a process its own address space. The operating system and hardware translate virtual addresses to physical memory, commonly using page tables to map pages to frames."
+  },
+  {
+    "id": "sample-deadlock",
+    "topic": "Deadlock",
+    "source": "Synthetic demo note",
+    "text": "A deadlock can occur when a group of processes is blocked because each is waiting for a resource held by another process in the group. Prevention, avoidance, and detection are distinct strategies for handling deadlocks."
+  },
+  {
+    "id": "sample-threads",
+    "topic": "Threads",
+    "source": "Synthetic demo note",
+    "text": "A thread is an execution path within a process. Threads in the same process can share its address space and resources while maintaining their own execution state."
+  }
+]
